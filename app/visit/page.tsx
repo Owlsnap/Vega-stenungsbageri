@@ -122,61 +122,38 @@ export default function VisitPage() {
           </a>
         </div>
 
-        {/* Masonry Gallery */}
-        <div className="masonry-grid w-full">
-          {/* Item 1 — cafe interior */}
-          <div className="masonry-item rounded-[32px] border-4 border-on-surface brutalist-shadow relative overflow-hidden group">
+        {/* Community Gallery — 3-col grid: col 3 spans 2 rows */}
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 w-full">
+          {/* Col 1, Row 1 — cafe interior */}
+          <div className="rounded-[32px] border-4 border-on-surface brutalist-shadow relative overflow-hidden group">
             <Image
               src="https://lh3.googleusercontent.com/aida-public/AB6AXuCPVKTOH_GmKmkw2SEDg8xSLA75z4dY6mseij8_lGdoc-qpAzqt8b_wQ95uPd5IYWIEpBpw-zJgF50FybQDY8i8MvAE7y25Wp0DMRvJa1sy2XYbIKag443Y47QOavrb_WZDi0RjwPSeClQbbVE6L3qpT6i3a3KpYd2QTHXSrM2khx7LaxwxlzHaciKpaS4UHC0nOBr-cpQNTQtCi-Yiu8sEAPHvxaI6HyeY1YvWFe-OYSUPnKOp6CVMNMRdvKW8YifBzgPNgZ-lt2Zz"
               alt="Cafe interior"
               width={800}
               height={600}
-              className="w-full h-auto object-cover group-hover:scale-105 transition-transform duration-700"
-              style={{ height: "auto" }}
+              className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
             />
             <div className="absolute bottom-6 left-6 bg-surface border-4 border-on-surface rounded-full px-6 py-2 font-label-bold text-label-bold uppercase shadow-[4px_4px_0px_0px_rgba(32,26,27,1)]">
               Morning Rush
             </div>
           </div>
 
-          {/* Item 2 — quote */}
-          <div className="masonry-item rounded-[32px] border-4 border-on-surface brutalist-shadow bg-tertiary-fixed p-12 text-center flex flex-col justify-center items-center gap-6 min-h-[300px] hover:-translate-y-2 transition-transform duration-300">
-            <span className="material-symbols-outlined text-6xl text-primary">format_quote</span>
-            <p className="font-headline-lg text-headline-lg text-on-surface italic leading-snug">
-              &ldquo;The architecture is bold, but the matcha is impossibly soft.&rdquo;
-            </p>
-            <p className="font-label-bold text-label-bold uppercase mt-4">@tokyoeats</p>
-          </div>
-
-          {/* Item 3 — matcha latte */}
-          <div className="masonry-item rounded-[32px] border-4 border-on-surface brutalist-shadow relative overflow-hidden group">
+          {/* Col 2, Row 1 — matcha latte */}
+          <div className="rounded-[32px] border-4 border-on-surface brutalist-shadow relative overflow-hidden group">
             <Image
               src="https://lh3.googleusercontent.com/aida-public/AB6AXuB1Y2JQRRi_6Lh4gEysh4sDUE44Q7gLdX8rXMF0M1u95_hx86-k6jHEp51bkjnBgJxTl8vudjMltqJ3C95XoRGKUF92BNdoSffV5S54lqvxF6uHPaWktOyGvqgB8z3dY3f-3uyOIICsH6Kd554kvfJBNqBZutbAz57JrcRQMuXywP2mXdsitRhyjENQZNMcgq5rv5I_TLo4R7f5ORSb1dkfTv2DyIobtfOsq6qJSqu0bNrYTd1AfVMXS8uLnojaDrG1EjnmqrwX8Sff"
               alt="Matcha latte"
               width={800}
               height={600}
-              className="w-full h-auto object-cover group-hover:scale-105 transition-transform duration-700"
-              style={{ height: "auto" }}
+              className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
             />
             <div className="absolute top-6 right-6 bg-primary text-on-primary border-4 border-on-surface rounded-full px-6 py-2 font-label-bold text-label-bold uppercase shadow-[4px_4px_0px_0px_rgba(32,26,27,1)]">
               Crafted
             </div>
           </div>
 
-          {/* Item 4 — graphic box */}
-          <div className="masonry-item rounded-[32px] border-4 border-on-surface brutalist-shadow bg-primary-container p-12 flex items-center justify-center min-h-[400px] overflow-hidden relative hover:bg-primary transition-colors duration-500 group">
-            <div className="absolute -right-8 -top-8 w-48 h-48 bg-surface rounded-full mix-blend-overlay opacity-50 blob-shape animate-[spin_10s_linear_infinite]" />
-            <div className="absolute -left-8 -bottom-8 w-32 h-32 bg-tertiary-container rounded-full mix-blend-multiply opacity-50 blob-shape" />
-            <span
-              className="material-symbols-outlined text-[150px] text-on-surface group-hover:text-surface transition-colors duration-500 drop-shadow-[8px_8px_0px_rgba(32,26,27,1)]"
-              style={{ fontVariationSettings: "'FILL' 1" }}
-            >
-              local_cafe
-            </span>
-          </div>
-
-          {/* Item 5 — callout */}
-          <div className="masonry-item rounded-[32px] border-4 border-on-surface brutalist-shadow bg-inverse-surface p-12 text-center flex flex-col justify-center items-center gap-6 min-h-[350px]">
+          {/* Col 3, Rows 1–2 — callout (row-span-2) */}
+          <div className="lg:row-span-2 rounded-[32px] border-4 border-on-surface brutalist-shadow bg-inverse-surface p-12 text-center flex flex-col justify-center items-center gap-6 min-h-[350px]">
             <h3 className="font-headline-xl text-headline-xl text-inverse-on-surface uppercase leading-none">
               Show Us<br />Your Cup
             </h3>
@@ -184,6 +161,27 @@ export default function VisitPage() {
               Tag #SakuraBrew for a weekly feature and free pastry!
             </p>
             <div className="mt-4 text-primary text-6xl font-black">↓</div>
+          </div>
+
+          {/* Col 1, Row 2 — quote */}
+          <div className="rounded-[32px] border-4 border-on-surface brutalist-shadow bg-tertiary-fixed p-12 text-center flex flex-col justify-center items-center gap-6 min-h-[300px] hover:-translate-y-2 transition-transform duration-300">
+            <span className="material-symbols-outlined text-6xl text-primary">format_quote</span>
+            <p className="font-headline-lg text-headline-lg text-on-surface italic leading-snug">
+              &ldquo;The architecture is bold, but the matcha is impossibly soft.&rdquo;
+            </p>
+            <p className="font-label-bold text-label-bold uppercase mt-4">@tokyoeats</p>
+          </div>
+
+          {/* Col 2, Row 2 — graphic box */}
+          <div className="rounded-[32px] border-4 border-on-surface brutalist-shadow bg-primary-container p-12 flex items-center justify-center min-h-[300px] overflow-hidden relative hover:bg-primary transition-colors duration-500 group">
+            <div className="absolute -right-8 -top-8 w-48 h-48 bg-surface rounded-full mix-blend-overlay opacity-50 blob-shape animate-[spin_10s_linear_infinite]" />
+            <div className="absolute -left-8 -bottom-8 w-32 h-32 bg-tertiary-container rounded-full mix-blend-multiply opacity-50 blob-shape" />
+            <span
+              className="material-symbols-outlined text-[120px] text-on-surface group-hover:text-surface transition-colors duration-500 drop-shadow-[8px_8px_0px_rgba(32,26,27,1)]"
+              style={{ fontVariationSettings: "'FILL' 1" }}
+            >
+              local_cafe
+            </span>
           </div>
         </div>
       </section>
