@@ -1,7 +1,8 @@
 import Image from "next/image";
+import FooterSimple from "../components/FooterSimple";
 
 export const metadata = {
-  title: "Our Story - Wofflans Bageri",
+  title: "Vår historia - Wofflans Bageri",
 };
 
 const STORY_IMAGE =
@@ -62,20 +63,20 @@ export default function StoryPage() {
                 eco
               </span>
               <span className="font-label-bold text-label-bold uppercase text-lg">
-                Chapter 01
+                Kapitel 01
               </span>
             </div>
             <h1 className="font-display-2xl text-display-2xl text-primary leading-none">
-              The Roots.
+              Rötterna.
             </h1>
             <p className="font-body-lg text-body-lg text-on-surface-variant max-w-xl">
-              It started with a single cherry blossom tree and a deep
-              appreciation for the quiet moments. We sought to blend the robust,
-              grounding energy of brutalist architecture with the fleeting,
-              delicate beauty of nature.
+              Det började med ett enda körsbärsblomträd och en djup
+              uppskattning för de stilla stunderna. Vi strävade efter att blanda
+              brutalistarkitekturens robusta, jordnära energi med naturens
+              flyktiga, delikata skönhet.
             </p>
             <button className="mt-4 font-label-bold text-label-bold uppercase bg-tertiary-container text-on-surface px-8 py-4 border-4 border-on-surface brutalist-shadow rounded-full hover:scale-105 transition-transform duration-200 flex items-center gap-2">
-              Discover the Origins
+              Upptäck ursprunget
               <span className="material-symbols-outlined">arrow_forward</span>
             </button>
           </div>
@@ -146,24 +147,24 @@ export default function StoryPage() {
                 coffee_maker
               </span>
               <span className="font-label-bold text-label-bold uppercase text-lg">
-                Chapter 02
+                Kapitel 02
               </span>
             </div>
             <h2 className="font-headline-xl text-headline-xl text-tertiary leading-tight">
-              The Brew.
+              Brygden.
             </h2>
             <p className="font-body-lg text-body-lg text-on-surface-variant max-w-xl">
-              Our process is unapologetic. We use heavy, industrial roasters to
-              extract profound flavors, yet finish every cup with floral,
-              ethereal notes. It is a constant dialogue between harsh reality
-              and soft dreams.
+              Vår process är oförsäktat. Vi använder tunga, industriella rosters
+              för att extrahera djupa smaker, men avslutar varje kopp med blommiga,
+              eteriska toner. Det är en ständig dialog mellan hård verklighet
+              och mjuka drömmar.
             </p>
             <div className="flex gap-4 flex-wrap mt-4">
               <span className="px-6 py-3 border-4 border-on-surface bg-surface-bright font-label-bold text-label-bold uppercase rounded-full -rotate-3 hover:scale-105 transition-transform brutalist-shadow">
-                Artisan Roasting
+                Hantverksrostning
               </span>
               <span className="px-6 py-3 border-4 border-on-surface bg-primary-container font-label-bold text-label-bold uppercase rounded-full rotate-3 hover:scale-105 transition-transform brutalist-shadow">
-                Petal Infusion
+                Kronbladsinfusion
               </span>
             </div>
           </div>
@@ -181,16 +182,16 @@ export default function StoryPage() {
               local_cafe
             </span>
             <span className="font-label-bold text-label-bold uppercase text-lg">
-              Chapter 03
+              Kapitel 03
             </span>
           </div>
           <h2 className="font-headline-xl text-headline-xl text-on-surface leading-tight">
-            The Space.
+            Utrymmet.
           </h2>
           <p className="font-body-lg text-body-lg text-on-surface-variant max-w-2xl text-center">
-            Concrete walls meets soft pink lighting. A brutalist-lite sanctuary
-            designed to foster connection. We built a space that demands your
-            attention but comforts your soul.
+            Betonväggar möter mjukt rosa ljus. En brutalistisk-lite fristad
+            utformad för att främja kontakt. Vi byggde ett utrymme som kräver
+            din uppmärksamhet men tröstar din själ.
           </p>
 
           <div className="relative w-full max-w-4xl h-[500px] mt-12">
@@ -224,22 +225,22 @@ export default function StoryPage() {
         <div className="absolute inset-0 opacity-20 bg-[radial-gradient(circle_at_center,_#ffb7c5_0%,_transparent_70%)] pointer-events-none" />
         <div className="max-w-[1440px] mx-auto flex flex-col items-center text-center relative z-10">
           <h2 className="font-display-2xl text-display-2xl text-primary-fixed leading-none uppercase mb-8">
-            Join the Story
+            Gå med i historien
           </h2>
           <p className="font-body-lg text-body-lg text-surface-dim max-w-2xl mb-16">
-            Become part of our narrative. Experience the juxtaposition of heavy
-            concrete and delicate petals. Subscribe for exclusive releases and
-            intimate events.
+            Bli en del av vår berättelse. Upplev sammanställningen av tung
+            betong och delikata kronblad. Prenumerera för exklusiva släpp och
+            intima evenemang.
           </p>
           <form className="flex flex-col sm:flex-row gap-4 w-full max-w-xl">
             <div className="relative flex-grow">
               <label className="sr-only" htmlFor="email">
-                Email Address
+                E-postadress
               </label>
               <input
                 id="email"
                 type="email"
-                placeholder="YOUR EMAIL"
+                placeholder="DIN E-POST"
                 className="w-full bg-surface-container-lowest text-on-surface font-label-bold text-label-bold uppercase px-6 py-4 border-4 border-surface-container-lowest focus:border-primary-container outline-none transition-colors brutalist-shadow rounded-full placeholder:text-outline"
               />
             </div>
@@ -247,11 +248,12 @@ export default function StoryPage() {
               type="submit"
               className="font-label-bold text-label-bold uppercase bg-primary-container text-on-primary-container px-8 py-4 border-4 border-primary-container brutalist-shadow rounded-full hover:scale-105 transition-all duration-200 whitespace-nowrap"
             >
-              Subscribe
+              Prenumerera
             </button>
           </form>
         </div>
       </section>
+      <FooterSimple />
     </main>
   );
 }

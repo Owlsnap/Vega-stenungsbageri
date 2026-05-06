@@ -1,11 +1,12 @@
 import Image from "next/image";
 import Link from "next/link";
+import FooterSimple from "./components/FooterSimple";
 
 export default function Home() {
   return (
     <main>
       {/* Hero */}
-      <section className="relative w-full bg-primary-container overflow-hidden flex flex-col items-center min-h-[921px]">
+      <section className="relative w-full overflow-hidden flex flex-col items-center min-h-[921px]">
         <div
           className="absolute inset-0 w-full h-full bg-cover bg-center z-0 mix-blend-overlay opacity-40"
           style={{
@@ -13,29 +14,29 @@ export default function Home() {
               "url('https://lh3.googleusercontent.com/aida-public/AB6AXuBbDneJUTSrLRK337dMxQysvq7XbL31C1D_evMFT3xhbl9GKzvnCoFMPChr_X7V4BzDMBuJSdvl6L2IptT7D3i6ETqJ80nsyczyZr6VfdYNwkV2Td90sXizC7OXeK46ctmU6BEYzBbzar81_Z8Jq5CwpG3wtE6B_IDKuGd8xAh_z9qVFQPZWupyHofg-kb5MFxuTTsBOjk4J8O_lfYOdvPMBi1GrytKzb7ROobHfNa5HyfCxBs3JTL-kevotYUjjHlnjVctAORWgUKW')",
           }}
         />
-        <span className="material-symbols-outlined text-surface text-6xl absolute top-[20%] left-[10%] rotate-12 opacity-80">
+        <span className="material-symbols-outlined text-6xl absolute top-[20%] left-[10%] rotate-12 opacity-80 text-primary-container">
           spa
         </span>
         <span className="material-symbols-outlined text-primary text-5xl absolute top-[40%] right-[15%] -rotate-45 opacity-60">
           local_florist
         </span>
-        <span className="material-symbols-outlined text-surface text-7xl absolute bottom-[30%] left-[20%] rotate-45 opacity-70">
+        <span className="material-symbols-outlined text-7xl absolute bottom-[30%] left-[20%] rotate-45 opacity-70 text-outline-variant">
           filter_vintage
         </span>
         <div className="relative z-10 w-full max-w-container-max mx-auto px-margin pt-24 pb-48 flex flex-col items-center text-center gap-8">
-          <h1 className="font-display-2xl text-display-2xl tracking-[-0.04em] text-on-surface max-w-[1000px] leading-[0.9] drop-shadow-md">
-            STEEPED IN BEAUTY
+          <h1 className="font-display-2xl text-display-2xl text-on-surface max-w-[1000px] leading-[0.9] drop-shadow-md">
+            GENOMSYRAD AV SKÖNHET
           </h1>
-          <p className="font-body-lg text-body-lg text-on-surface max-w-[600px] bg-surface/40 p-6 rounded-3xl backdrop-blur-md shadow-sm">
-            Experience the brutal elegance of perfectly extracted espresso
-            meeting the delicate notes of spring blossoms. We craft moments,
-            not just beverages.
+          <p className="font-body-lg text-body-lg text-on-surface max-w-[600px] p-6 rounded-3xl backdrop-blur-md shadow-sm bg-surface-container-low/60">
+            Upplev den brutala elegansen hos perfekt extraherat espresso som
+            möter de delikata tonerna av vårblommor. Vi skapar stunder,
+            inte bara drycker.
           </p>
           <Link
             href="/menu"
-            className="bg-surface text-primary font-label-bold text-label-bold tracking-[0.1em] uppercase px-12 py-6 rounded-full shadow-lg hover:-translate-y-2 hover:shadow-xl transition-all duration-300 flex items-center gap-4 mt-8"
+            className="font-label-bold text-label-bold uppercase px-12 py-6 rounded-full shadow-lg hover:-translate-y-2 hover:shadow-xl transition-all duration-300 flex items-center gap-4 mt-8 bg-primary text-on-primary"
           >
-            View Menu
+            Se menyn
             <span className="material-symbols-outlined">arrow_forward</span>
           </Link>
         </div>
@@ -57,13 +58,13 @@ export default function Home() {
         <div className="w-full max-w-container-max mx-auto px-margin pt-24">
           <div className="flex flex-col items-center mb-24 text-center">
             <h2 className="font-headline-xl text-headline-xl tracking-[-0.02em] text-primary lowercase tracking-tight mb-4">
-              featured brews.
+              utvalda drycker.
             </h2>
             <Link
               href="/menu"
               className="font-label-bold text-label-bold tracking-[0.1em] uppercase text-on-surface flex items-center gap-2 hover:text-primary transition-colors bg-primary-container px-6 py-3 rounded-full shadow-sm hover:shadow-md"
             >
-              Explore All{" "}
+              Utforska alla{" "}
               <span className="material-symbols-outlined">east</span>
             </Link>
           </div>
@@ -83,14 +84,14 @@ export default function Home() {
               <div className="p-10 flex flex-col flex-grow justify-between text-center items-center">
                 <div>
                   <span className="inline-block px-4 py-1 rounded-full font-label-bold text-label-bold tracking-[0.1em] uppercase mb-6 bg-primary text-on-primary">
-                    Signature
+                    Signatur
                   </span>
                   <h3 className="font-headline-lg text-headline-lg text-primary mb-4 lowercase">
                     tokyo rose latte
                   </h3>
                   <p className="font-body-md text-body-md text-on-surface-variant">
-                    Espresso cut with oat milk and infused with our house-made
-                    cherry blossom syrup. Finished with dried edible petals.
+                    Espresso med havremjölk och vår hemgjorda körsbärsblomsirap.
+                    Avslutad med torkade ätbara kronblad.
                   </p>
                 </div>
               </div>
@@ -117,8 +118,8 @@ export default function Home() {
                     kyoto black
                   </h3>
                   <p className="font-body-md text-body-md text-on-surface-variant">
-                    A single-origin dark roast with notes of dark chocolate,
-                    volcanic soil, and a surprisingly clean, sharp finish.
+                    En single-origin mörkrost med toner av mörk choklad,
+                    vulkanisk jord och en överraskande ren, skarp avslutning.
                   </p>
                 </div>
               </div>
@@ -139,15 +140,14 @@ export default function Home() {
               <div className="p-10 flex flex-col flex-grow justify-between text-center items-center">
                 <div>
                   <span className="inline-block px-4 py-1 rounded-full font-label-bold text-label-bold tracking-[0.1em] uppercase mb-6 bg-tertiary text-on-tertiary">
-                    Iced
+                    Iskall
                   </span>
                   <h3 className="font-headline-lg text-headline-lg text-primary mb-4 lowercase">
                     matcha spring
                   </h3>
                   <p className="font-body-md text-body-md text-on-surface-variant">
-                    Ceremonial grade matcha whisked over ice, topped with a
-                    float of sweet blossom cream. A vivid clash of green and
-                    pink.
+                    Ceremoniellt matcha vispat över is, toppat med söt blommkräm.
+                    En livfull krock av grönt och rosa.
                   </p>
                 </div>
               </div>
@@ -181,20 +181,21 @@ export default function Home() {
         </div>
         <div className="max-w-container-max mx-auto text-center relative z-10 flex flex-col items-center">
           <p className="font-display-2xl text-display-2xl tracking-[-0.04em] text-on-primary lowercase tracking-tighter leading-[0.85] break-words drop-shadow-lg">
-            unapologetically
+            oförsäktat
             <br />
-            refined.
+            raffinerad.
           </p>
           <div className="mt-12 inline-block bg-surface p-8 rounded-[40px] shadow-2xl transform rotate-2 max-w-[700px]">
             <p className="font-body-lg text-body-lg text-on-surface text-center">
-              We don&apos;t do quiet luxury. We do bold, structural flavor
-              wrapped in soft, botanical aesthetics. Welcome to the collision of
-              concrete and petals.
+              Vi gör inte tyst lyx. Vi gör djärv, strukturell smak insvept i
+              mjuk, botanisk estetik. Välkommen till kollisionen av betong
+              och kronblad.
             </p>
           </div>
         </div>
       </section>
       <div className="w-full bg-surface h-[60px]" />
+      <FooterSimple />
     </main>
   );
 }

@@ -19,26 +19,26 @@ export default function Header() {
             href="/menu"
             className="font-label-bold text-label-bold tracking-[0.1em] text-on-surface hover:text-primary transition-colors duration-200"
           >
-            Menu
+            Meny
           </Link>
           <Link
             href="/visit"
             className="font-label-bold text-label-bold tracking-[0.1em] text-on-surface hover:text-primary transition-colors duration-200"
           >
-            Visit Us
+            Besök oss
           </Link>
           <Link
             href="/story"
             className="font-label-bold text-label-bold tracking-[0.1em] text-on-surface hover:text-primary transition-colors duration-200"
           >
-            Our Story
+            Vår historia
           </Link>
         </nav>
         <Link
           href="/visit"
           className="hidden md:block bg-primary text-on-primary font-label-bold text-label-bold tracking-[0.1em] px-8 py-4 rounded-full shadow-lg hover:-translate-y-1 hover:shadow-xl transition-all duration-200"
         >
-          Order Now
+          Beställ nu
         </Link>
         <button className="md:hidden flex items-center justify-center p-2 text-primary">
           <span className="material-symbols-outlined">menu</span>

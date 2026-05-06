@@ -1,7 +1,8 @@
 import Image from "next/image";
+import Footer from "../components/Footer";
 
 export const metadata = {
-  title: "Menu - Wofflans Bageri",
+  title: "Meny - Wofflans Bageri",
 };
 
 export default function MenuPage() {
@@ -27,28 +28,28 @@ export default function MenuPage() {
         {/* Section Header */}
         <div className="mb-24 text-center relative flex flex-col items-center">
           <h1 className="font-display-2xl text-display-2xl text-on-surface uppercase mb-8 transform -rotate-2">
-            Curated <br /> Offerings.
+            Utvalda <br /> erbjudanden.
           </h1>
           <p className="font-body-lg text-body-lg text-on-surface-variant max-w-2xl text-center">
-            Experience our signature blends and handcrafted sweets. Each item is
-            meticulously prepared, balancing structural intensity with delicate
-            flavor profiles.
+            Upplev våra signaturblandningar och handgjorda sötsaker. Varje produkt
+            är noggrant förberedd med balans mellan strukturell intensitet och
+            delikata smakprofiler.
           </p>
         </div>
 
         {/* Sticky Filter Bar */}
         <div className="sticky top-[88px] z-40 bg-surface/80 backdrop-blur-md py-8 flex flex-wrap justify-center gap-6 mb-32 rounded-[40px]">
           <button className="bg-primary text-on-primary border-4 border-on-surface rounded-full w-28 h-28 flex items-center justify-center font-label-bold text-label-bold uppercase shadow-[6px_6px_0px_0px_rgba(32,26,27,1)] hover:-translate-y-2 hover:shadow-[10px_10px_0px_0px_rgba(32,26,27,1)] transition-all duration-300 transform rotate-3">
-            All
+            Alla
           </button>
           <button className="bg-surface-container-lowest text-on-surface border-4 border-on-surface rounded-full w-28 h-28 flex items-center justify-center font-label-bold text-label-bold uppercase shadow-[6px_6px_0px_0px_rgba(32,26,27,1)] hover:bg-surface-container hover:-translate-y-2 hover:shadow-[10px_10px_0px_0px_rgba(32,26,27,1)] transition-all duration-300 transform -rotate-2">
-            Coffee
+            Kaffe
           </button>
           <button className="bg-surface-container-lowest text-on-surface border-4 border-on-surface rounded-full w-28 h-28 flex items-center justify-center font-label-bold text-label-bold uppercase shadow-[6px_6px_0px_0px_rgba(32,26,27,1)] hover:bg-surface-container hover:-translate-y-2 hover:shadow-[10px_10px_0px_0px_rgba(32,26,27,1)] transition-all duration-300 transform rotate-6">
-            Tea
+            Te
           </button>
           <button className="bg-surface-container-lowest text-on-surface border-4 border-on-surface rounded-full w-28 h-28 flex items-center justify-center font-label-bold text-label-bold uppercase shadow-[6px_6px_0px_0px_rgba(32,26,27,1)] hover:bg-surface-container hover:-translate-y-2 hover:shadow-[10px_10px_0px_0px_rgba(32,26,27,1)] transition-all duration-300 transform -rotate-3">
-            Sweets
+            Sötsaker
           </button>
         </div>
 
@@ -71,7 +72,7 @@ export default function MenuPage() {
             </div>
             <div className="relative z-10 w-full md:w-1/2 pl-4 pr-12">
               <div className="inline-block bg-surface-container-lowest text-on-surface font-label-bold text-label-bold px-6 py-3 border-4 border-on-surface rounded-full mb-8 shadow-[4px_4px_0px_0px_rgba(32,26,27,1)] transform -rotate-3">
-                SIGNATURE
+                SIGNATUR
               </div>
               <h2 className="font-display-2xl text-display-2xl text-on-surface mb-8 leading-none drop-shadow-md">
                 Sakura
@@ -79,9 +80,9 @@ export default function MenuPage() {
                 Latte
               </h2>
               <p className="font-body-lg text-body-lg text-on-surface-variant max-w-lg mb-8">
-                Our flagship beverage. A delicate balance of earthy espresso,
-                steamed oat milk, and our house-made cherry blossom reduction.
-                Served with a dusting of freeze-dried petals.
+                Vår flaggskeppsdryck. En delikat balans av jordnära espresso,
+                ångad havremjölk och vår hemgjorda körsbärsblomreduktion.
+                Serveras med en doft av frystad torkade kronblad.
               </p>
             </div>
           </article>
@@ -108,8 +109,8 @@ export default function MenuPage() {
                 Mochi
               </h2>
               <p className="font-body-lg text-body-lg text-on-surface-variant max-w-lg mb-8">
-                Chewy, pillowy rice cake filled with ceremonial grade matcha
-                infused sweet red bean paste.
+                Seg, mjuk riskaka fylld med matcha av ceremoniell klass
+                blandad med söt röd bönpasta.
               </p>
             </div>
           </article>
@@ -136,8 +137,8 @@ export default function MenuPage() {
                 Tart
               </h2>
               <p className="font-body-lg text-body-lg text-on-surface-variant max-w-lg mb-8">
-                A sharp, citrusy yuzu curd set in a structural buttery shell,
-                crowned with torched meringue.
+                En skarp, citrusig yuzukräm i ett strukturerat smörigt skal,
+                krönt med flamberad maräng.
               </p>
             </div>
           </article>
@@ -159,7 +160,7 @@ export default function MenuPage() {
             </div>
             <div className="relative z-10 w-full md:w-1/2 pr-4 pl-12 text-right flex flex-col items-end">
               <div className="inline-block bg-surface text-on-surface font-label-bold text-label-bold px-6 py-3 border-4 border-on-surface rounded-full mb-8 shadow-[4px_4px_0px_0px_rgba(32,26,27,1)] transform rotate-3">
-                SPECIALTY
+                SPECIALITET
               </div>
               <h2 className="font-display-2xl text-display-2xl text-on-primary-fixed-variant mb-8 tracking-tighter leading-none drop-shadow-lg">
                 Kyoto
@@ -167,20 +168,21 @@ export default function MenuPage() {
                 Cold Brew
               </h2>
               <p className="font-body-lg text-body-lg text-on-primary-fixed-variant max-w-lg mb-12">
-                Slow-dripped over 12 hours using our custom towering glass
-                apparatus. Yields an incredibly smooth, low-acidity profile with
-                notes of dark chocolate and black cherry.
+                Långsamt droppat under 12 timmar med vår specialbyggda glassapparat.
+                Ger en otroligt len, lågsyrlig profil med toner av mörk choklad
+                och svart körsbär.
               </p>
               <button className="bg-surface border-4 border-on-surface text-on-surface px-8 py-4 rounded-full hover:bg-primary-container hover:text-on-primary-container transition-colors shadow-[8px_8px_0px_0px_rgba(32,26,27,1)] transform -rotate-2 font-label-bold text-label-bold uppercase flex items-center gap-2 hover:scale-105">
                 <span className="material-symbols-outlined" style={{ fontVariationSettings: "'FILL' 1" }}>
                   add
                 </span>
-                Add to Order
+                Lägg till beställning
               </button>
             </div>
           </article>
         </div>
       </main>
+      <Footer />
     </>
   );
 }

@@ -1,7 +1,8 @@
 import Image from "next/image";
+import Footer from "../components/Footer";
 
 export const metadata = {
-  title: "Visit Us — Wofflans Bageri",
+  title: "Besök oss — Wofflans Bageri",
 };
 
 export default function VisitPage() {
@@ -38,9 +39,9 @@ export default function VisitPage() {
           {/* Address card */}
           <div className="flex-1 bg-surface rounded-[40px] border-4 border-on-surface brutalist-shadow-lg p-12 lg:p-16 flex flex-col gap-8 text-center lg:text-left transform rotate-[-2deg] hover:rotate-0 transition-transform duration-300">
             <h1 className="font-display-2xl text-display-2xl text-on-surface uppercase leading-[0.9] tracking-tighter text-stroke-primary">
-              Find<br />
+              Hitta<br />
               <span className="text-primary" style={{ WebkitTextStroke: "0" }}>
-                Us
+                oss
               </span>
             </h1>
             <address className="font-body-lg text-body-lg text-on-surface-variant not-italic flex flex-col gap-2 mt-4">
@@ -57,7 +58,7 @@ export default function VisitPage() {
             </address>
             <div className="flex justify-center lg:justify-start">
               <button className="w-max mt-6 bg-primary text-on-primary font-label-bold text-label-bold uppercase px-8 py-6 rounded-full border-4 border-on-surface shadow-[6px_6px_0px_0px_rgba(32,26,27,1)] hover:-translate-x-1 hover:-translate-y-1 hover:shadow-[10px_10px_0px_0px_rgba(32,26,27,1)] transition-all duration-200 flex items-center gap-4 group">
-                Get Directions
+                Vägbeskrivning
                 <span
                   className="material-symbols-outlined group-hover:translate-x-2 transition-transform"
                   style={{ fontVariationSettings: "'FILL' 1" }}
@@ -73,28 +74,28 @@ export default function VisitPage() {
             <div className="flex items-center justify-center gap-4 border-b-4 border-on-surface pb-6">
               <span className="material-symbols-outlined text-6xl text-primary">schedule</span>
               <h2 className="font-headline-xl text-headline-xl text-on-surface uppercase leading-none">
-                Hours
+                Öppettider
               </h2>
             </div>
             <ul className="font-body-lg text-body-lg text-on-surface flex flex-col gap-6 font-bold">
               <li className="flex justify-between items-center bg-primary px-6 py-4 rounded-2xl border-2 border-on-surface shadow-[4px_4px_0px_0px_rgba(32,26,27,1)] text-on-primary">
-                <span className="font-label-bold text-label-bold uppercase">Monday</span>
-                <span>Closed</span>
+                <span className="font-label-bold text-label-bold uppercase">Måndag</span>
+                <span>Stängt</span>
               </li>
               <li className="flex justify-between items-center bg-surface px-6 py-4 rounded-2xl border-2 border-on-surface shadow-[4px_4px_0px_0px_rgba(32,26,27,1)]">
-                <span className="font-label-bold text-label-bold uppercase">Tue — Thu</span>
+                <span className="font-label-bold text-label-bold uppercase">Tis — Tor</span>
                 <span>07:30 — 16:30</span>
               </li>
               <li className="flex justify-between items-center bg-surface px-6 py-4 rounded-2xl border-2 border-on-surface shadow-[4px_4px_0px_0px_rgba(32,26,27,1)]">
-                <span className="font-label-bold text-label-bold uppercase">Friday</span>
+                <span className="font-label-bold text-label-bold uppercase">Fredag</span>
                 <span>07:00 — 16:30</span>
               </li>
               <li className="flex justify-between items-center bg-surface px-6 py-4 rounded-2xl border-2 border-on-surface shadow-[4px_4px_0px_0px_rgba(32,26,27,1)]">
-                <span className="font-label-bold text-label-bold uppercase">Saturday</span>
+                <span className="font-label-bold text-label-bold uppercase">Lördag</span>
                 <span>08:00 — 15:00</span>
               </li>
               <li className="flex justify-between items-center bg-surface px-6 py-4 rounded-2xl border-2 border-on-surface shadow-[4px_4px_0px_0px_rgba(32,26,27,1)]">
-                <span className="font-label-bold text-label-bold uppercase">Sunday</span>
+                <span className="font-label-bold text-label-bold uppercase">Söndag</span>
                 <span>09:00 — 15:00</span>
               </li>
             </ul>
@@ -106,10 +107,10 @@ export default function VisitPage() {
       <section className="w-full max-w-container-max mx-auto px-margin py-section-gap flex flex-col gap-12 bg-surface">
         <div className="flex flex-col items-center text-center gap-6 mb-8">
           <h2 className="font-display-2xl text-display-2xl text-primary uppercase leading-none tracking-tighter drop-shadow-[4px_4px_0px_rgba(32,26,27,1)]">
-            Community
+            Gemenskap
           </h2>
           <p className="font-body-lg text-body-lg text-on-surface max-w-2xl">
-            Join the Wofflans Bageri family. Tag us in your photos for a chance to be featured!
+            Gå med i Wofflans Bageri-familjen. Tagga oss i dina foton för en chans att bli featured!
           </p>
           <a
             href="#"
@@ -134,7 +135,7 @@ export default function VisitPage() {
               className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
             />
             <div className="absolute bottom-6 left-6 bg-surface border-4 border-on-surface rounded-full px-6 py-2 font-label-bold text-label-bold uppercase shadow-[4px_4px_0px_0px_rgba(32,26,27,1)]">
-              Morning Rush
+              Morgonrush
             </div>
           </div>
 
@@ -148,17 +149,17 @@ export default function VisitPage() {
               className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
             />
             <div className="absolute top-6 right-6 bg-primary text-on-primary border-4 border-on-surface rounded-full px-6 py-2 font-label-bold text-label-bold uppercase shadow-[4px_4px_0px_0px_rgba(32,26,27,1)]">
-              Crafted
+              Hantverk
             </div>
           </div>
 
           {/* Col 3, Rows 1–2 — callout (row-span-2) */}
           <div className="lg:row-span-2 rounded-[32px] border-4 border-on-surface brutalist-shadow bg-inverse-surface p-12 text-center flex flex-col justify-center items-center gap-6 min-h-[350px]">
             <h3 className="font-headline-xl text-headline-xl text-inverse-on-surface uppercase leading-none">
-              Show Us<br />Your Cup
+              Visa oss<br />ditt kaffe
             </h3>
             <p className="font-body-lg text-body-lg text-surface-variant">
-              Tag #SakuraBrew for a weekly feature and free pastry!
+              Tagga #SakuraBrew för en veckovis funktion och ett gratis bakverk!
             </p>
             <div className="mt-4 text-primary text-6xl font-black">↓</div>
           </div>
@@ -167,7 +168,7 @@ export default function VisitPage() {
           <div className="rounded-[32px] border-4 border-on-surface brutalist-shadow bg-tertiary-fixed p-12 text-center flex flex-col justify-center items-center gap-6 min-h-[300px] hover:-translate-y-2 transition-transform duration-300">
             <span className="material-symbols-outlined text-6xl text-primary">format_quote</span>
             <p className="font-headline-lg text-headline-lg text-on-surface italic leading-snug">
-              &ldquo;The architecture is bold, but the matcha is impossibly soft.&rdquo;
+              &ldquo;Arkitekturen är djärv, men matchan är omöjligt mjuk.&rdquo;
             </p>
             <p className="font-label-bold text-label-bold uppercase mt-4">@tokyoeats</p>
           </div>
@@ -185,6 +186,7 @@ export default function VisitPage() {
           </div>
         </div>
       </section>
+      <Footer />
     </main>
   );
 }

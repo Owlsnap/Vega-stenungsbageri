@@ -87,7 +87,7 @@ export default function Footer() {
               className="hover:scale-105 transition-all duration-300"
             />
             <p className="font-body-lg text-body-lg text-on-primary font-bold bg-on-surface px-6 py-3 rounded-xl">
-              © 2025 WOFFLANS BAGERI.<br />CRAFTED WITH LOVE AND PETALS.
+              © 2025 WOFFLANS BAGERI.<br />SKAPAD MED KÄRLEK OCH KRONBLAD.
             </p>
           </div>
         </div>

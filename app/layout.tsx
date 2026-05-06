@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import { Inter, Noto_Serif } from "next/font/google";
 import "./globals.css";
 import Header from "./components/Header";
-import Footer from "./components/Footer";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -27,7 +26,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${inter.variable} ${notoSerif.variable}`}>
+    <html lang="sv" className={`${inter.variable} ${notoSerif.variable}`}>
       <head>
         <link
           rel="stylesheet"
@@ -37,7 +36,6 @@ export default function RootLayout({
       <body className="bg-surface text-on-surface font-body-lg antialiased selection:bg-primary-container selection:text-on-primary-container overflow-x-hidden">
         <Header />
         {children}
-        <Footer />
       </body>
     </html>
   );
