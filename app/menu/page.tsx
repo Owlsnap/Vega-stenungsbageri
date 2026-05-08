@@ -57,11 +57,8 @@ export default function MenuPage() {
                 height={500}
                 className="w-[65%] object-cover rounded-[60px] border-8 border-on-surface shadow-[16px_16px_0px_0px_rgba(32,26,27,1)] transform rotate-3 transition-transform duration-500 group-hover:rotate-6 group-hover:scale-105"
               />
-              <div className="absolute -top-8 -right-8 bg-surface-container-lowest border-4 border-on-surface text-on-surface font-headline-lg px-6 py-4 rounded-full shadow-[8px_8px_0px_0px_rgba(32,26,27,1)] transform rotate-12 z-20">
-                $7.50
-              </div>
             </div>
-            <div className="relative z-10 w-full md:w-1/2 pl-4 pr-12">
+            <div className="relative z-10 w-full md:w-1/2 px-4 md:pl-4 md:pr-12">
               <div className="inline-block bg-surface-container-lowest text-on-surface font-label-bold text-label-bold px-6 py-3 border-4 border-on-surface rounded-full mb-8 shadow-[4px_4px_0px_0px_rgba(32,26,27,1)] transform -rotate-3">
                 SIGNATUR
               </div>
@@ -89,11 +86,8 @@ export default function MenuPage() {
                 height={500}
                 className="w-[60%] object-cover rounded-[50px] border-8 border-on-surface shadow-[16px_16px_0px_0px_rgba(32,26,27,1)] transform -rotate-2 transition-transform duration-500 group-hover:-rotate-4 group-hover:scale-105"
               />
-              <div className="absolute -bottom-6 -left-6 bg-surface-container-lowest border-4 border-on-surface text-on-surface font-headline-lg px-6 py-4 rounded-full shadow-[8px_8px_0px_0px_rgba(32,26,27,1)] transform -rotate-12 z-20">
-                $5.00
-              </div>
             </div>
-            <div className="relative z-10 w-full md:w-1/2 pr-4 pl-12 text-right flex flex-col items-end">
+            <div className="relative z-10 w-full md:w-1/2 px-4 md:pr-4 md:pl-12 text-left md:text-right flex flex-col items-start md:items-end">
               <h2 className="font-display-2xl text-display-2xl text-on-surface mb-8 leading-none drop-shadow-md">
                 Saffrans
                 <br />
@@ -117,11 +111,8 @@ export default function MenuPage() {
                 height={500}
                 className="w-[55%] object-cover rounded-[70px] border-8 border-on-surface shadow-[16px_16px_0px_0px_rgba(32,26,27,1)] transform rotate-4 transition-transform duration-500 group-hover:rotate-8 group-hover:scale-105"
               />
-              <div className="absolute top-1/2 -right-8 -translate-y-1/2 bg-surface-container-lowest border-4 border-on-surface text-on-surface font-headline-lg px-6 py-4 rounded-full shadow-[8px_8px_0px_0px_rgba(32,26,27,1)] transform rotate-6 z-20">
-                $8.50
-              </div>
             </div>
-            <div className="relative z-10 w-full md:w-1/2 pl-4 pr-12">
+            <div className="relative z-10 w-full md:w-1/2 px-4 md:pl-4 md:pr-12">
               <h2 className="font-display-2xl text-display-2xl text-on-surface mb-8 leading-none drop-shadow-md">
                 Hjortron
                 <br />
@@ -145,11 +136,8 @@ export default function MenuPage() {
                 height={600}
                 className="w-[50%] object-cover rounded-[40px] border-8 border-on-surface shadow-[24px_24px_0px_0px_rgba(32,26,27,1)] transform -rotate-3 transition-transform duration-500 group-hover:-rotate-5 group-hover:scale-105"
               />
-              <div className="absolute bottom-1/4 -left-12 bg-surface border-4 border-on-surface text-on-surface font-headline-xl px-8 py-6 rounded-full shadow-[12px_12px_0px_0px_rgba(32,26,27,1)] transform -rotate-6 z-20 font-black">
-                $6.00
-              </div>
             </div>
-            <div className="relative z-10 w-full md:w-1/2 pr-4 pl-12 text-right flex flex-col items-end">
+            <div className="relative z-10 w-full md:w-1/2 px-4 md:pr-4 md:pl-12 text-left md:text-right flex flex-col items-start md:items-end">
               <div className="inline-block bg-surface text-on-surface font-label-bold text-label-bold px-6 py-3 border-4 border-on-surface rounded-full mb-8 shadow-[4px_4px_0px_0px_rgba(32,26,27,1)] transform rotate-3">
                 SPECIALITET
               </div>

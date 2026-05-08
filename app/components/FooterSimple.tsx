@@ -20,20 +20,20 @@ export default function FooterSimple() {
         <nav className="flex flex-col gap-4">
           <a
             href="#"
-            className="font-headline-lg text-headline-lg text-on-surface-variant hover:text-primary transition-colors duration-300 uppercase leading-none"
+            className="font-headline-lg text-sm sm:text-headline-lg text-on-surface-variant hover:text-primary transition-colors duration-300 uppercase leading-none"
           >
             Instagram
           </a>
 
           <a
             href="mailto:info@wofflansbageri.se"
-            className="font-headline-lg text-headline-lg text-on-surface-variant hover:text-primary transition-colors duration-300 uppercase leading-none"
+            className="font-headline-lg text-sm sm:text-headline-lg text-on-surface-variant hover:text-primary transition-colors duration-300 uppercase leading-none"
           >
             info@wofflansbageri.se
           </a>
           <a
             href="mailto:order@wofflansbageri.se"
-            className="font-headline-lg text-headline-lg text-on-surface-variant hover:text-primary transition-colors duration-300 uppercase leading-none"
+            className="font-headline-lg text-sm sm:text-headline-lg text-on-surface-variant hover:text-primary transition-colors duration-300 uppercase leading-none"
           >
             order@wofflansbageri.se
           </a>
@@ -41,7 +41,7 @@ export default function FooterSimple() {
             href="https://maps.google.com/?q=Vega+Allé+152,+136+48+Handen"
             target="_blank"
             rel="noopener noreferrer"
-            className="font-headline-lg text-headline-lg text-on-surface-variant hover:text-primary transition-colors duration-300 uppercase leading-none flex items-center gap-2"
+            className="font-headline-lg text-sm sm:text-headline-lg text-on-surface-variant hover:text-primary transition-colors duration-300 uppercase leading-none flex items-center gap-2"
           >
             Vega Allé 152, Handen
             <span className="material-symbols-outlined" style={{ fontVariationSettings: "'FILL' 1" }}>location_on</span>

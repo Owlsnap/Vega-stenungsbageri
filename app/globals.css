@@ -169,3 +169,16 @@
 .animate-float-fast {
   animation: float-fast 4s ease-in-out infinite;
 }
+
+@media (max-width: 639px) {
+  :root {
+    --spacing-margin: 20px;
+    --spacing-section-gap: 64px;
+    --text-display-2xl: 40px;
+    --text-display-2xl--line-height: 105%;
+    --text-headline-xl: 32px;
+    --text-headline-xl--line-height: 110%;
+    --text-headline-lg: 24px;
+    --text-headline-lg--line-height: 115%;
+  }
+}

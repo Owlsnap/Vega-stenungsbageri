@@ -44,7 +44,7 @@ export default function Footer() {
               href="https://www.instagram.com/wofflansstenugnsbageri/"
               target="_blank"
               rel="noopener noreferrer"
-              className="font-headline-lg text-headline-lg text-on-primary hover:text-tertiary-fixed transition-colors duration-300 w-max bg-surface-tint px-6 py-2 rounded-2xl border-2 border-on-surface shadow-[4px_4px_0px_0px_rgba(32,26,27,1)] flex items-center gap-2"
+              className="font-headline-lg text-sm sm:text-headline-lg text-on-primary hover:text-tertiary-fixed transition-colors duration-300 w-max bg-surface-tint px-6 py-2 rounded-2xl border-2 border-on-surface shadow-[4px_4px_0px_0px_rgba(32,26,27,1)] flex items-center gap-2"
             >
               <InstagramIcon />
               Instagram
@@ -53,20 +53,20 @@ export default function Footer() {
               href="https://www.facebook.com/wofflansstenugnsbageri/"
               target="_blank"
               rel="noopener noreferrer"
-              className="font-headline-lg text-headline-lg text-on-primary hover:text-tertiary-fixed transition-colors duration-300 w-max bg-surface-tint px-6 py-2 rounded-2xl border-2 border-on-surface shadow-[4px_4px_0px_0px_rgba(32,26,27,1)] flex items-center gap-2"
+              className="font-headline-lg text-sm sm:text-headline-lg text-on-primary hover:text-tertiary-fixed transition-colors duration-300 w-max bg-surface-tint px-6 py-2 rounded-2xl border-2 border-on-surface shadow-[4px_4px_0px_0px_rgba(32,26,27,1)] flex items-center gap-2"
             >
               <FacebookIcon />
               Facebook
             </a>
             <a
               href="mailto:info@wofflansbageri.se"
-              className="font-headline-lg text-headline-lg text-on-primary hover:text-tertiary-fixed transition-colors duration-300 w-max bg-surface-tint px-6 py-2 rounded-2xl border-2 border-on-surface shadow-[4px_4px_0px_0px_rgba(32,26,27,1)]"
+              className="font-headline-lg text-sm sm:text-headline-lg text-on-primary hover:text-tertiary-fixed transition-colors duration-300 w-max bg-surface-tint px-6 py-2 rounded-2xl border-2 border-on-surface shadow-[4px_4px_0px_0px_rgba(32,26,27,1)]"
             >
               info@wofflansbageri.se
             </a>
             <a
               href="mailto:order@wofflansbageri.se"
-              className="font-headline-lg text-headline-lg text-on-primary hover:text-tertiary-fixed transition-colors duration-300 w-max bg-surface-tint px-6 py-2 rounded-2xl border-2 border-on-surface shadow-[4px_4px_0px_0px_rgba(32,26,27,1)]"
+              className="font-headline-lg text-sm sm:text-headline-lg text-on-primary hover:text-tertiary-fixed transition-colors duration-300 w-max bg-surface-tint px-6 py-2 rounded-2xl border-2 border-on-surface shadow-[4px_4px_0px_0px_rgba(32,26,27,1)]"
             >
               order@wofflansbageri.se
             </a>
@@ -74,7 +74,7 @@ export default function Footer() {
               href="https://maps.google.com/?q=Vega+Allé+152,+136+48+Handen"
               target="_blank"
               rel="noopener noreferrer"
-              className="font-headline-lg text-headline-lg text-tertiary-fixed font-bold hover:scale-105 transition-transform duration-300 w-max flex items-center gap-2 bg-on-surface px-6 py-2 rounded-2xl border-2 border-transparent shadow-[4px_4px_0px_0px_rgba(255,255,255,0.2)]"
+              className="font-headline-lg text-sm sm:text-headline-lg text-tertiary-fixed font-bold hover:scale-105 transition-transform duration-300 w-max flex items-center gap-2 bg-on-surface px-6 py-2 rounded-2xl border-2 border-transparent shadow-[4px_4px_0px_0px_rgba(255,255,255,0.2)]"
             >
               Vega Allé 152, Handen
               <span className="material-symbols-outlined text-4xl" style={{ fontVariationSettings: "'FILL' 1" }}>location_on</span>
@@ -87,7 +87,7 @@ export default function Footer() {
               alt="Wofflans Bageri"
               width={360}
               height={360}
-              className="hover:scale-105 transition-all duration-300"
+              className="w-full max-w-[180px] sm:max-w-[360px] hover:scale-105 transition-all duration-300"
             />
             <p className="font-body-lg text-body-lg text-on-primary font-bold bg-on-surface px-6 py-3 rounded-xl">
               © 2026 WOFFLANS BAGERI.<br />

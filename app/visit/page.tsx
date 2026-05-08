@@ -40,7 +40,7 @@ export default function VisitPage() {
 
         <div className="relative z-20 w-full max-w-container-max mx-auto px-margin flex flex-col lg:flex-row items-center gap-16">
           {/* Address card */}
-          <div className="flex-1 bg-surface rounded-[40px] border-4 border-on-surface brutalist-shadow-lg p-12 lg:p-16 flex flex-col gap-8 text-center lg:text-left transform rotate-[-2deg] hover:rotate-0 transition-transform duration-300">
+          <div className="flex-1 bg-surface rounded-[40px] border-4 border-on-surface brutalist-shadow-lg p-6 md:p-12 lg:p-16 flex flex-col gap-8 text-center lg:text-left transform rotate-[-2deg] hover:rotate-0 transition-transform duration-300">
             <h1 className="font-display-2xl text-display-2xl text-on-surface uppercase leading-[0.9] tracking-tighter text-stroke-primary">
               Hitta<br />
               <span className="text-primary" style={{ WebkitTextStroke: "0" }}>
@@ -73,7 +73,7 @@ export default function VisitPage() {
           </div>
 
           {/* Hours card */}
-          <div className="flex-1 w-full max-w-md bg-tertiary-container rounded-[40px] border-4 border-on-surface brutalist-shadow-lg p-10 lg:p-14 flex flex-col gap-8 transform rotate-[2deg] hover:rotate-0 transition-transform duration-300">
+          <div className="flex-1 w-full max-w-md bg-tertiary-container rounded-[40px] border-4 border-on-surface brutalist-shadow-lg p-6 md:p-10 lg:p-14 flex flex-col gap-8 transform rotate-[2deg] hover:rotate-0 transition-transform duration-300">
             <div className="flex items-center justify-center gap-4 border-b-4 border-on-surface pb-6">
               <span className="material-symbols-outlined text-6xl text-primary">schedule</span>
               <h2 className="font-headline-lg text-headline-lg text-on-surface uppercase leading-none">

@@ -7,7 +7,7 @@ export default function Home() {
   return (
     <main>
       {/* Hero */}
-      <section className="relative w-full overflow-hidden flex flex-col items-center min-h-[921px]">
+      <section className="relative w-full overflow-hidden flex flex-col items-center min-h-[600px] md:min-h-[921px]">
         <div
           className="absolute inset-0 w-full h-full bg-cover bg-center z-0 mix-blend-overlay opacity-40"
           style={{
@@ -24,7 +24,7 @@ export default function Home() {
         <span className="material-symbols-outlined text-7xl absolute bottom-[30%] left-[20%] rotate-45 opacity-70 text-outline-variant">
           filter_vintage
         </span>
-        <div className="relative z-10 w-full max-w-container-max mx-auto px-margin pt-24 pb-48 flex flex-col md:flex-row items-center justify-center gap-12">
+        <div className="relative z-10 w-full max-w-container-max mx-auto px-margin pt-16 pb-20 md:pt-24 md:pb-48 flex flex-col md:flex-row items-center justify-center gap-12">
           <div className="flex flex-col items-center gap-8 flex-1">
             <h1 className="font-display-2xl text-headline-xl text-on-surface max-w-[700px] leading-[1] drop-shadow-md">
               Deg, drama och drömmar.
@@ -161,7 +161,7 @@ export default function Home() {
       </section>
 
       {/* Statement */}
-      <section className="w-full bg-primary relative pt-32 pb-24 px-margin overflow-hidden">
+      <section className="w-full bg-primary relative pt-16 pb-16 md:pt-32 md:pb-24 px-margin overflow-hidden">
         <span className="material-symbols-outlined text-5xl absolute top-[20%] right-[20%] -rotate-12 opacity-25 text-on-primary pointer-events-none">spa</span>
         <span className="material-symbols-outlined text-4xl absolute bottom-[20%] left-[25%] rotate-30 opacity-20 text-on-primary pointer-events-none">filter_vintage</span>
         <svg
