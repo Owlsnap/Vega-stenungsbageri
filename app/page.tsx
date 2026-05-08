@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import FooterSimple from "./components/FooterSimple";
+import HeroImage from "./components/HeroImage";
 
 export default function Home() {
   return (
@@ -23,22 +24,25 @@ export default function Home() {
         <span className="material-symbols-outlined text-7xl absolute bottom-[30%] left-[20%] rotate-45 opacity-70 text-outline-variant">
           filter_vintage
         </span>
-        <div className="relative z-10 w-full max-w-container-max mx-auto px-margin pt-24 pb-48 flex flex-col items-center text-center gap-8">
-          <h1 className="font-display-2xl text-display-2xl text-on-surface max-w-[1000px] leading-[0.9] drop-shadow-md">
-            GENOMSYRAD AV SKÖNHET
-          </h1>
-          <p className="font-body-lg text-body-lg text-on-surface max-w-[600px] p-6 rounded-3xl backdrop-blur-md shadow-sm bg-surface-container-low/60">
-            Upplev den brutala elegansen hos perfekt extraherat espresso som
-            möter de delikata tonerna av vårblommor. Vi skapar stunder,
-            inte bara drycker.
-          </p>
-          <Link
-            href="/menu"
-            className="font-label-bold text-label-bold uppercase px-12 py-6 rounded-full shadow-lg hover:-translate-y-2 hover:shadow-xl transition-all duration-300 flex items-center gap-4 mt-8 bg-primary text-on-primary"
-          >
-            Se menyn
-            <span className="material-symbols-outlined">arrow_forward</span>
-          </Link>
+        <div className="relative z-10 w-full max-w-container-max mx-auto px-margin pt-24 pb-48 flex flex-col md:flex-row items-center justify-center gap-12">
+          <div className="flex flex-col items-center gap-8 flex-1">
+            <h1 className="font-display-2xl text-headline-xl text-on-surface max-w-[700px] leading-[1] drop-shadow-md">
+              Deg, drama och drömmar.
+            </h1>
+            <p className="font-body-lg text-body-lg text-on-surface max-w-[600px] p-6 rounded-3xl backdrop-blur-md shadow-sm bg-surface-container-low/60">
+              Vi tar vår deg på allvar och våra bakverk ännu allvarligare.
+              Varje limpa, bulle och tart är noggrant gjord för att vara
+              värd din stund.
+            </p>
+            <Link
+              href="/menu"
+              className="font-label-bold text-label-bold uppercase px-12 py-6 rounded-full shadow-lg hover:-translate-y-2 hover:shadow-xl transition-all duration-300 flex items-center gap-4 mt-8 bg-primary text-on-primary"
+            >
+              Se menyn
+              <span className="material-symbols-outlined">arrow_forward</span>
+            </Link>
+          </div>
+          <HeroImage />
         </div>
         <svg
           className="absolute bottom-0 left-0 w-full h-auto text-surface"
@@ -54,11 +58,14 @@ export default function Home() {
       </section>
 
       {/* Featured Brews */}
-      <section className="w-full bg-surface pb-32 relative">
+      <section className="w-full bg-surface pb-32 relative overflow-hidden">
+        <span className="material-symbols-outlined text-5xl absolute top-[12%] right-[6%] rotate-12 opacity-40 text-tertiary pointer-events-none">bakery_dining</span>
+        <span className="material-symbols-outlined text-4xl absolute top-[55%] left-[4%] -rotate-12 opacity-35 text-primary-container pointer-events-none">cookie</span>
+        <span className="material-symbols-outlined text-6xl absolute bottom-[8%] right-[10%] rotate-45 opacity-30 text-outline-variant pointer-events-none">local_cafe</span>
         <div className="w-full max-w-container-max mx-auto px-margin pt-24">
           <div className="flex flex-col items-center mb-24 text-center">
             <h2 className="font-headline-xl text-headline-xl tracking-[-0.02em] text-primary lowercase tracking-tight mb-4">
-              utvalda drycker.
+              utvalda paket.
             </h2>
             <Link
               href="/menu"
@@ -74,8 +81,8 @@ export default function Home() {
               <div className="h-[350px] w-full overflow-hidden p-6 pb-0">
                 <div className="relative h-full w-full organic-shape overflow-hidden group-hover:scale-105 transition-transform duration-700 shadow-md">
                   <Image
-                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuAxjkA7b9kHrwQJfnulOMa5Gy-I3MuLMBpDAEGcbfODjy8EXSLLGDotTMPq_HKN3rAuOLEqkIcutYF3H9s0x5YGHhphTVdetcgOmi8HrBvmyFrngawsKKqWU-DvNeoxSV60fXzUqJx17-GroCi60K04OjQIrQRGQzVbg9QgSpF7Pzs-ECBy5A4GwhNKiQZKnvqgLA3PVbVnun6q6N7UVbnfnSqts84HC2qQlBDgfnr2lKkgmb5yuaO5htJRX9YHiy_JiygUh7AzReV2"
-                    alt="Tokyo Rose Latte"
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuDax_69HoVJFfTuKYAQDqacRnJAh3Bt6Q4M1r7WvdX5sq8zQAbLRsxM76MqF5mN__hH7RWHDA0iy5wp6tPDDNB8nH3aRcwD3taTS5wx_K2n23dRlgmv19M6BLuwnnc-z6i4x2WSszYClLh7abpG9hXpaQd0oKcIMOnDhWbTIrSxexfYaQax-tl6aFDhDAj4py2WwN0sUeS0vkJ3Mf_WKqtu1Tui0RbvnpVH20281tpDMsJ3phPFVP05KsQUQzCQD81Si4VZgpMl1ws"
+                    alt="Frukostpaket"
                     fill
                     className="object-cover"
                   />
@@ -84,14 +91,13 @@ export default function Home() {
               <div className="p-10 flex flex-col flex-grow justify-between text-center items-center">
                 <div>
                   <span className="inline-block px-4 py-1 rounded-full font-label-bold text-label-bold tracking-[0.1em] uppercase mb-6 bg-primary text-on-primary">
-                    Signatur
+                    Klassiker
                   </span>
                   <h3 className="font-headline-lg text-headline-lg text-primary mb-4 lowercase">
-                    tokyo rose latte
+                    frukostpaket
                   </h3>
                   <p className="font-body-md text-body-md text-on-surface-variant">
-                    Espresso med havremjölk och vår hemgjorda körsbärsblomsirap.
-                    Avslutad med torkade ätbara kronblad.
+                    Det perfekta morgonvalet: nybakat bröd, krämigt smör och de pålägg som faktiskt gör morgonen värd det.
                   </p>
                 </div>
               </div>
@@ -102,8 +108,8 @@ export default function Home() {
               <div className="h-[350px] w-full overflow-hidden p-6 pb-0">
                 <div className="relative h-full w-full organic-shape-2 overflow-hidden group-hover:scale-105 transition-transform duration-700 shadow-md">
                   <Image
-                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuC9t-6XA8gIItJ3DvI3IiYQiiEa_QXJSQLgfzgoGGPcAr3XGFbGvKxXzCWrJpyhw3lSNjy2bjx2nKVdGPyu9Vb-SYC_-kTME8n0WHV_PJnrLCyrQJnq-0QaqdJm_RYZWNItB5DbHK5ccWK79v9vL2aO9X9VouyY3yz3V_DpOCn6K9IIytxtvv6nwDTb_K0Zv-K0JdxcWxxi5bA5VaLV4bOoZ5CFVv9I8yoVGYhsjQwrow-V4ZzSE3jO8a80ECO3C3_oS2BeruTLZDhd"
-                    alt="Kyoto Black"
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuAkTvYtyzzwp7PFUdBzZDk_hdyrEhK-I8AH8Ef9wG1cZj21sTSSVY3Q38QAqqRV8jnJI07qI1H9lHkmtuKmtMy-rrbQHnht6-DLkwWJDiCohVw0d6T9ftBFGThX2HjL3BLHMJBUTkvDkcf8MC_9biBLlpGNq9ASn0t8hSxCuMi2C7LxHqzU2nRpse32Z6LnbIx1OyUOd_H6suTirKFufJwuKfgJSxJ6rNaq8KOGmXvP9UBm-mxQZdrkjDjTtzsnZ5UT5P2UEf2kU_k"
+                    alt="Surdegskorg"
                     fill
                     className="object-cover"
                   />
@@ -112,14 +118,13 @@ export default function Home() {
               <div className="p-10 flex flex-col flex-grow justify-between text-center items-center">
                 <div>
                   <span className="inline-block px-4 py-1 rounded-full font-label-bold text-label-bold tracking-[0.1em] uppercase mb-6 bg-on-surface text-surface">
-                    Pour Over
+                    Surdeg
                   </span>
                   <h3 className="font-headline-lg text-headline-lg text-primary mb-4 lowercase">
-                    kyoto black
+                    surdegskorg
                   </h3>
                   <p className="font-body-md text-body-md text-on-surface-variant">
-                    En single-origin mörkrost med toner av mörk choklad,
-                    vulkanisk jord och en överraskande ren, skarp avslutning.
+                    En korg med våra bästa surdegsbröd — krispig skorpa, segt inkråm och en syra som sitter kvar.
                   </p>
                 </div>
               </div>
@@ -130,8 +135,8 @@ export default function Home() {
               <div className="h-[350px] w-full overflow-hidden p-6 pb-0">
                 <div className="relative h-full w-full organic-shape overflow-hidden group-hover:scale-105 transition-transform duration-700 shadow-md">
                   <Image
-                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuDCLEQMCxERPFZiwPYUTBhhYw0_rdMEhe2augCu7fMewVnuMJcGx9skrLMDy6f9O7W0IKIgDe5JgPW2lfwzAvMBPKFRN2nuJaDRp63MDWv8Kyyy3JTTbvIiTvUyMuoa54HVdVlyNUfJOZbV8j4H4GYa7It-Y7kVptDpeYEhMzwfg9TgHtNE3--73lCVrTdix7X7xjh7nv_xkSlijJTczlLAXn9Kyb68T-eFoZuDI8S6Svjxt0N1DZBWbrbK6zDNIW3hXX3d9aIKEJpQ"
-                    alt="Matcha Spring"
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuDx-GURqWjEjsL_GJNN97KGN52aRhtErJU6ZCIVSQyErOV1v5_174J_At-FZ3_9jBqC6Mni5h9OdpNw-NM_PejB0sASSGhkySsQWSpWRRx7gvQNLXH-UOj3m_v8BWFoNguClhGtQaSLdjtzpd82SOyGnp4z_tLf7LPgb2Hr2k3Gxr4BKBakPJXLsC5AONSlxN3tUeI336YhcQcNHTMtqjvOpUoVfdxm9oKlaZ2wqhByfHcf5G9jpyw1yHkM65bEfMs9d95R_nQCrnQ"
+                    alt="Sötsaksbox"
                     fill
                     className="object-cover"
                   />
@@ -140,14 +145,13 @@ export default function Home() {
               <div className="p-10 flex flex-col flex-grow justify-between text-center items-center">
                 <div>
                   <span className="inline-block px-4 py-1 rounded-full font-label-bold text-label-bold tracking-[0.1em] uppercase mb-6 bg-tertiary text-on-tertiary">
-                    Iskall
+                    Fika
                   </span>
                   <h3 className="font-headline-lg text-headline-lg text-primary mb-4 lowercase">
-                    matcha spring
+                    sötsaksbox
                   </h3>
                   <p className="font-body-md text-body-md text-on-surface-variant">
-                    Ceremoniellt matcha vispat över is, toppat med söt blommkräm.
-                    En livfull krock av grönt och rosa.
+                    Handgjorda bullar, drömmar och småkakor — perfekt för en fika som faktiskt känns som något.
                   </p>
                 </div>
               </div>
@@ -158,6 +162,8 @@ export default function Home() {
 
       {/* Statement */}
       <section className="w-full bg-primary relative pt-32 pb-24 px-margin overflow-hidden">
+        <span className="material-symbols-outlined text-5xl absolute top-[20%] right-[20%] -rotate-12 opacity-25 text-on-primary pointer-events-none">spa</span>
+        <span className="material-symbols-outlined text-4xl absolute bottom-[20%] left-[25%] rotate-30 opacity-20 text-on-primary pointer-events-none">filter_vintage</span>
         <svg
           className="absolute top-0 left-0 w-full h-auto text-surface rotate-180"
           fill="none"
@@ -181,15 +187,13 @@ export default function Home() {
         </div>
         <div className="max-w-container-max mx-auto text-center relative z-10 flex flex-col items-center">
           <p className="font-display-2xl text-display-2xl tracking-[-0.04em] text-on-primary lowercase tracking-tighter leading-[0.85] break-words drop-shadow-lg">
-            oförsäktat
+            gjort för hand.
             <br />
-            raffinerad.
+            säsong för säsong.
           </p>
           <div className="mt-12 inline-block bg-surface p-8 rounded-[40px] shadow-2xl transform rotate-2 max-w-[700px]">
-            <p className="font-body-lg text-body-lg text-on-surface text-center">
-              Vi gör inte tyst lyx. Vi gör djärv, strukturell smak insvept i
-              mjuk, botanisk estetik. Välkommen till kollisionen av betong
-              och kronblad.
+            <p className="font-body-lg text-body-lg text-on-surface text-center leading-loose">
+              Varje bulle, limpa och tårta görs för hand — ett hantverk som syns i varje skiva.
             </p>
           </div>
         </div>

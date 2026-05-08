@@ -5,8 +5,12 @@ export const metadata = {
   title: "Vår historia - Wofflans Bageri",
 };
 
-const STORY_IMAGE =
-  "https://lh3.googleusercontent.com/aida-public/AB6AXuA6U4SVTqbQrGXiv5yN0xXbWJZr_WHoDG7YZU-YytFxFFZSAT857c7arkhEhZEpLW-ka2QFsZddzVFlXTkqgMDbDG-YjMeUE9UGdk9kcUIugdKnwC4WGFGFEO4GTS-SoItVQR9TIepl2TdkzHke0YZPB0l1un73H3fGii4yYXb68ngiPKRYHNKIA6qUZ3kGaTgvhH06Sr9NB0zrzW1FJoSH7Fi8nIJNUSet8l1wJJO1CFlAHzgov4TI_wuxyVlkCWGVXNjhGH14nVWd";
+const STORY_IMAGES = [
+  "https://images.unsplash.com/photo-1517686469429-8bdb88b9f907?q=80&w=2940&auto=format&fit=crop",
+  "https://images.unsplash.com/photo-1607151815172-254f6b0c9b4b?q=80&w=987&auto=format&fit=crop",
+  "https://plus.unsplash.com/premium_photo-1665669263531-cdcbe18e7fe4?q=80&w=2125&auto=format&fit=crop",
+  "https://images.unsplash.com/photo-1495147466023-ac5c588e2e94?q=80&w=987&auto=format&fit=crop",
+];
 
 export default function StoryPage() {
   return (
@@ -29,13 +33,13 @@ export default function StoryPage() {
           className="material-symbols-outlined text-secondary/20 text-5xl absolute top-[800px] left-1/4 animate-float-fast"
           style={{ fontVariationSettings: "'FILL' 1" }}
         >
-          coffee
+          bakery_dining
         </span>
         <span
           className="material-symbols-outlined text-primary-container/40 text-9xl absolute top-[1200px] -right-10 animate-float-slow"
           style={{ fontVariationSettings: "'FILL' 1" }}
         >
-          local_cafe
+          cake
         </span>
         <span
           className="material-symbols-outlined text-tertiary-container/50 text-7xl absolute top-[1800px] left-10 animate-float"
@@ -47,7 +51,7 @@ export default function StoryPage() {
           className="material-symbols-outlined text-primary/20 text-6xl absolute top-[2200px] right-1/3 animate-float-fast"
           style={{ fontVariationSettings: "'FILL' 1" }}
         >
-          coffee_maker
+          cookie
         </span>
       </div>
 
@@ -70,10 +74,9 @@ export default function StoryPage() {
               Rötterna.
             </h1>
             <p className="font-body-lg text-body-lg text-on-surface-variant max-w-xl">
-              Det började med ett enda körsbärsblomträd och en djup
-              uppskattning för de stilla stunderna. Vi strävade efter att blanda
-              brutalistarkitekturens robusta, jordnära energi med naturens
-              flyktiga, delikata skönhet.
+              Det började med en gammal receptbok och en djup kärlek till
+              hantverket. Vi ville skapa något genuint — bröd och bakverk
+              formade med tålamod, enkla råvaror och respekt för traditionen.
             </p>
             <button className="mt-4 font-label-bold text-label-bold uppercase bg-tertiary-container text-on-surface px-8 py-4 border-4 border-on-surface brutalist-shadow rounded-full hover:scale-105 transition-transform duration-200 flex items-center gap-2">
               Upptäck ursprunget
@@ -85,7 +88,7 @@ export default function StoryPage() {
             <div className="absolute inset-0 bg-primary-fixed rounded-full rotate-6 scale-105 opacity-50 blur-2xl" />
             <div className="relative z-10 w-full h-full -rotate-3">
               <Image
-                src={STORY_IMAGE}
+                src={STORY_IMAGES[0]}
                 alt="Cherry blossoms and roots"
                 fill
                 className="object-cover rounded-[100px] rounded-tl-none rounded-br-none border-8 border-surface-container-lowest shadow-2xl"
@@ -95,14 +98,14 @@ export default function StoryPage() {
               <span className="font-headline-lg text-headline-lg block text-center leading-none">
                 Est.
                 <br />
-                2024
+                2018
               </span>
             </div>
           </div>
         </div>
       </section>
 
-      {/* Chapter 2: The Brew */}
+      {/* Chapter 2: The Craft */}
       <section className="relative z-10 w-full py-48 px-margin bg-surface-container -mt-20">
         <div className="absolute top-0 left-0 w-full overflow-hidden leading-none">
           <svg
@@ -124,17 +127,17 @@ export default function StoryPage() {
             <div className="w-[70%] h-[70%] bg-primary-container rounded-full absolute mix-blend-multiply filter blur-xl opacity-70 right-0 bottom-0 animate-float-slow" />
             <div className="relative z-10 w-[80%] h-[80%]">
               <Image
-                src={STORY_IMAGE}
-                alt="Coffee brewing process"
+                src={STORY_IMAGES[1]}
+                alt="Baking process"
                 fill
                 className="object-cover rounded-full border-8 border-surface-container-lowest shadow-2xl"
               />
             </div>
-            <span className="material-symbols-outlined text-secondary absolute top-10 left-10 text-4xl rotate-45 animate-float-fast">
-              coffee
+            <span className="material-symbols-outlined text-secondary absolute top-10 left-10 text-4xl rotate-45 animate-float-fast pointer-events-none select-none">
+              bakery_dining
             </span>
-            <span className="material-symbols-outlined text-secondary absolute bottom-20 right-10 text-5xl -rotate-12 animate-float">
-              coffee
+            <span className="material-symbols-outlined text-secondary absolute bottom-20 right-10 text-5xl -rotate-12 animate-float pointer-events-none select-none">
+              cookie
             </span>
           </div>
 
@@ -144,27 +147,27 @@ export default function StoryPage() {
                 className="material-symbols-outlined text-2xl"
                 style={{ fontVariationSettings: "'FILL' 1" }}
               >
-                coffee_maker
+                cake
               </span>
               <span className="font-label-bold text-label-bold uppercase text-lg">
                 Kapitel 02
               </span>
             </div>
             <h2 className="font-headline-xl text-headline-xl text-tertiary leading-tight">
-              Brygden.
+              Hantverket.
             </h2>
             <p className="font-body-lg text-body-lg text-on-surface-variant max-w-xl">
-              Vår process är oförsäktat. Vi använder tunga, industriella rosters
-              för att extrahera djupa smaker, men avslutar varje kopp med blommiga,
-              eteriska toner. Det är en ständig dialog mellan hård verklighet
-              och mjuka drömmar.
+              Varje dag börjar vi innan gryningen — degar knådas, ugnar värms
+              och doften av nybakat bröd fyller lokalen. Vi använder
+              säsongsbetonade ingredienser och tar inga genvägar. Det är ett
+              ständigt samspel mellan precision och känsla.
             </p>
             <div className="flex gap-4 flex-wrap mt-4">
               <span className="px-6 py-3 border-4 border-on-surface bg-surface-bright font-label-bold text-label-bold uppercase rounded-full -rotate-3 hover:scale-105 transition-transform brutalist-shadow">
-                Hantverksrostning
+                Hantverksbakning
               </span>
               <span className="px-6 py-3 border-4 border-on-surface bg-primary-container font-label-bold text-label-bold uppercase rounded-full rotate-3 hover:scale-105 transition-transform brutalist-shadow">
-                Kronbladsinfusion
+                Säsongsrecept
               </span>
             </div>
           </div>
@@ -179,7 +182,7 @@ export default function StoryPage() {
               className="material-symbols-outlined text-2xl"
               style={{ fontVariationSettings: "'FILL' 1" }}
             >
-              local_cafe
+              storefront
             </span>
             <span className="font-label-bold text-label-bold uppercase text-lg">
               Kapitel 03
@@ -189,15 +192,15 @@ export default function StoryPage() {
             Utrymmet.
           </h2>
           <p className="font-body-lg text-body-lg text-on-surface-variant max-w-2xl text-center">
-            Betonväggar möter mjukt rosa ljus. En brutalistisk-lite fristad
-            utformad för att främja kontakt. Vi byggde ett utrymme som kräver
-            din uppmärksamhet men tröstar din själ.
+            Ett varmt och välkomnande rum utformat för att få dig att stanna
+            kvar. Vi skapade en plats där doften av nybakade godsaker möter
+            mjukt ljus och ett lugnt tempo — ett andrum mitt i vardagen.
           </p>
 
           <div className="relative w-full max-w-4xl h-[500px] mt-12">
             <div className="absolute left-0 top-0 w-[60%] h-[350px] z-10 -rotate-6">
               <Image
-                src={STORY_IMAGE}
+                src={STORY_IMAGES[2]}
                 alt="Interior concrete"
                 fill
                 className="object-cover rounded-[40px] border-8 border-surface-container-lowest shadow-2xl"
@@ -205,7 +208,7 @@ export default function StoryPage() {
             </div>
             <div className="absolute right-0 bottom-0 w-[55%] h-[350px] z-20 rotate-3">
               <Image
-                src={STORY_IMAGE}
+                src={STORY_IMAGES[3]}
                 alt="Soft pink lighting"
                 fill
                 className="object-cover rounded-full border-8 border-primary shadow-2xl"
@@ -225,12 +228,12 @@ export default function StoryPage() {
         <div className="absolute inset-0 opacity-20 bg-[radial-gradient(circle_at_center,_#ffb7c5_0%,_transparent_70%)] pointer-events-none" />
         <div className="max-w-[1440px] mx-auto flex flex-col items-center text-center relative z-10">
           <h2 className="font-display-2xl text-display-2xl text-primary-fixed leading-none uppercase mb-8">
-            Gå med i historien
+            Följ vår historia
           </h2>
           <p className="font-body-lg text-body-lg text-surface-dim max-w-2xl mb-16">
-            Bli en del av vår berättelse. Upplev sammanställningen av tung
-            betong och delikata kronblad. Prenumerera för exklusiva släpp och
-            intima evenemang.
+            Bli en del av vår berättelse. Var först med att höra om nya
+            bakverk, säsongsmenyer och intima evenemang. Prenumerera och håll
+            dig uppdaterad.
           </p>
           <form className="flex flex-col sm:flex-row gap-4 w-full max-w-xl">
             <div className="relative flex-grow">

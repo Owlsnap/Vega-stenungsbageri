@@ -15,6 +15,9 @@ const FacebookIcon = () => (
 export default function Footer() {
   return (
     <footer className="bg-primary w-full relative overflow-hidden">
+      <span className="material-symbols-outlined text-6xl absolute top-[15%] right-[8%] rotate-12 opacity-20 text-on-primary pointer-events-none select-none">bakery_dining</span>
+      <span className="material-symbols-outlined text-5xl absolute bottom-[20%] left-[5%] -rotate-20 opacity-15 text-on-primary pointer-events-none select-none">local_florist</span>
+      <span className="material-symbols-outlined text-8xl absolute top-[40%] right-[2%] rotate-45 opacity-10 text-on-primary pointer-events-none select-none">filter_vintage</span>
       {/* Wave curve — absolute, rotated 180°, filled with surface color to cut into the footer top */}
       <div className="absolute top-0 left-0 w-full overflow-hidden leading-none z-0 rotate-180 pointer-events-none">
         <svg
@@ -87,7 +90,11 @@ export default function Footer() {
               className="hover:scale-105 transition-all duration-300"
             />
             <p className="font-body-lg text-body-lg text-on-primary font-bold bg-on-surface px-6 py-3 rounded-xl">
-              © 2025 WOFFLANS BAGERI.<br />SKAPAD MED KÄRLEK OCH KRONBLAD.
+              © 2026 WOFFLANS BAGERI.<br />
+              <span className="inline-flex items-center gap-1">
+                <span className="material-symbols-outlined text-base" style={{ fontVariationSettings: "'FILL' 1" }}>favorite</span>
+                SKAPAD MED KÄRLEK OCH KRONBLAD.
+              </span>
             </p>
           </div>
         </div>

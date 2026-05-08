@@ -10,6 +10,9 @@ export default function VisitPage() {
     <main>
       {/* Find Us / Hero */}
       <section className="relative w-full min-h-[800px] bg-primary-container overflow-hidden flex items-center justify-center py-section-gap">
+        <span className="material-symbols-outlined text-6xl absolute top-[15%] left-[8%] rotate-12 opacity-50 text-primary pointer-events-none z-10">local_cafe</span>
+        <span className="material-symbols-outlined text-5xl absolute top-[40%] right-[10%] -rotate-30 opacity-40 text-on-primary-container pointer-events-none z-10">local_florist</span>
+        <span className="material-symbols-outlined text-7xl absolute bottom-[25%] left-[15%] rotate-45 opacity-30 text-outline-variant pointer-events-none z-10">spa</span>
         {/* Map background */}
         <div className="absolute inset-0 w-full h-full z-0 opacity-40 mix-blend-color-burn">
           <Image
@@ -73,7 +76,7 @@ export default function VisitPage() {
           <div className="flex-1 w-full max-w-md bg-tertiary-container rounded-[40px] border-4 border-on-surface brutalist-shadow-lg p-10 lg:p-14 flex flex-col gap-8 transform rotate-[2deg] hover:rotate-0 transition-transform duration-300">
             <div className="flex items-center justify-center gap-4 border-b-4 border-on-surface pb-6">
               <span className="material-symbols-outlined text-6xl text-primary">schedule</span>
-              <h2 className="font-headline-xl text-headline-xl text-on-surface uppercase leading-none">
+              <h2 className="font-headline-lg text-headline-lg text-on-surface uppercase leading-none">
                 Öppettider
               </h2>
             </div>
@@ -104,19 +107,24 @@ export default function VisitPage() {
       </section>
 
       {/* Community Section */}
-      <section className="w-full max-w-container-max mx-auto px-margin py-section-gap flex flex-col gap-12 bg-surface">
+      <section className="w-full max-w-container-max mx-auto px-margin py-section-gap flex flex-col gap-12 bg-surface relative overflow-hidden">
+        <span className="material-symbols-outlined text-5xl absolute top-[5%] right-[4%] -rotate-12 opacity-30 text-primary-container pointer-events-none">filter_vintage</span>
+        <span className="material-symbols-outlined text-4xl absolute bottom-[10%] left-[2%] rotate-20 opacity-25 text-tertiary pointer-events-none">cookie</span>
         <div className="flex flex-col items-center text-center gap-6 mb-8">
           <h2 className="font-display-2xl text-display-2xl text-primary uppercase leading-none tracking-tighter drop-shadow-[4px_4px_0px_rgba(32,26,27,1)]">
             Gemenskap
           </h2>
           <p className="font-body-lg text-body-lg text-on-surface max-w-2xl">
-            Gå med i Wofflans Bageri-familjen. Tagga oss i dina foton för en chans att bli featured!
+            Tagga oss i dina foton för en chans att vinna veckans gratis bakverk.
+            Vi väljer ut den bästa bilden — och du väljer vilket bakverk du tar hem.
           </p>
           <a
-            href="#"
+            href="https://www.instagram.com/wofflansstenugnsbageri/"
+            target="_blank"
+            rel="noopener noreferrer"
             className="font-headline-lg text-headline-lg text-on-surface bg-primary-container px-8 py-4 rounded-full border-4 border-on-surface shadow-[6px_6px_0px_0px_rgba(32,26,27,1)] hover:-translate-y-1 hover:shadow-[8px_8px_0px_0px_rgba(32,26,27,1)] transition-all flex items-center gap-4 group"
           >
-            @SakuraBrew
+            @wofflan
             <span className="material-symbols-outlined text-4xl group-hover:rotate-45 transition-transform">
               north_east
             </span>
@@ -156,10 +164,11 @@ export default function VisitPage() {
           {/* Col 3, Rows 1–2 — callout (row-span-2) */}
           <div className="lg:row-span-2 rounded-[32px] border-4 border-on-surface brutalist-shadow bg-inverse-surface p-12 text-center flex flex-col justify-center items-center gap-6 min-h-[350px]">
             <h3 className="font-headline-xl text-headline-xl text-inverse-on-surface uppercase leading-none">
-              Visa oss<br />ditt kaffe
+              Visa oss<br />ditt bästa
             </h3>
             <p className="font-body-lg text-body-lg text-surface-variant">
-              Tagga #SakuraBrew för en veckovis funktion och ett gratis bakverk!
+              Tagga #Wofflans och din morgonrutin kan bli allas morgoninspo.
+              Plus ett gratis bakverk — för att du förtjänar det.
             </p>
             <div className="mt-4 text-primary text-6xl font-black">↓</div>
           </div>
@@ -168,7 +177,7 @@ export default function VisitPage() {
           <div className="rounded-[32px] border-4 border-on-surface brutalist-shadow bg-tertiary-fixed p-12 text-center flex flex-col justify-center items-center gap-6 min-h-[300px] hover:-translate-y-2 transition-transform duration-300">
             <span className="material-symbols-outlined text-6xl text-primary">format_quote</span>
             <p className="font-headline-lg text-headline-lg text-on-surface italic leading-snug">
-              &ldquo;Arkitekturen är djärv, men matchan är omöjligt mjuk.&rdquo;
+              &ldquo;Kom för en bulle, stannade i en timme. Det händer varje gång.&rdquo;
             </p>
             <p className="font-label-bold text-label-bold uppercase mt-4">@tokyoeats</p>
           </div>

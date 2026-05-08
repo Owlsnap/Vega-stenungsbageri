@@ -2,7 +2,12 @@ import Image from "next/image";
 
 export default function FooterSimple() {
   return (
-    <footer className="bg-surface-container w-full mt-section-gap border-t-4 border-on-surface flex flex-col gap-gutter px-margin py-section-gap max-w-container-max mx-auto relative z-10 rounded-t-[60px]">
+    <footer className="bg-surface-container w-full mt-section-gap border-t-4 border-on-surface flex flex-col gap-gutter px-margin py-section-gap max-w-container-max mx-auto relative z-10 rounded-t-[60px] overflow-hidden">
+      <span className="material-symbols-outlined text-5xl absolute top-[10%] right-[4%] -rotate-12 opacity-25 text-primary-container pointer-events-none select-none">spa</span>
+      <span className="material-symbols-outlined text-4xl absolute bottom-[15%] right-[10%] rotate-20 opacity-20 text-outline-variant pointer-events-none select-none">cookie</span>
+      <span className="material-symbols-outlined text-6xl absolute top-[30%] left-[40%] rotate-12 opacity-20 text-tertiary pointer-events-none select-none">local_florist</span>
+      <span className="material-symbols-outlined text-5xl absolute bottom-[25%] left-[50%] -rotate-30 opacity-15 text-primary pointer-events-none select-none">filter_vintage</span>
+      <span className="material-symbols-outlined text-4xl absolute top-[55%] right-[35%] rotate-45 opacity-20 text-outline-variant pointer-events-none select-none">bakery_dining</span>
       <div className="mb-8">
         <Image
           src="/wofflans-logo.svg"
