@@ -20,27 +20,31 @@ export default function FooterSimple() {
         <nav className="flex flex-col gap-4">
           <a
             href="#"
-            className="font-headline-xl text-headline-xl text-on-surface-variant hover:text-primary transition-colors duration-300 uppercase leading-none"
+            className="font-headline-lg text-headline-lg text-on-surface-variant hover:text-primary transition-colors duration-300 uppercase leading-none"
           >
             Instagram
           </a>
+
           <a
-            href="#"
-            className="font-headline-xl text-headline-xl text-on-surface-variant hover:text-primary transition-colors duration-300 uppercase leading-none"
+            href="mailto:info@wofflansbageri.se"
+            className="font-headline-lg text-headline-lg text-on-surface-variant hover:text-primary transition-colors duration-300 uppercase leading-none"
           >
-            Platser
+            info@wofflansbageri.se
           </a>
           <a
-            href="#"
-            className="font-headline-xl text-headline-xl text-on-surface-variant hover:text-primary transition-colors duration-300 uppercase leading-none"
+            href="mailto:order@wofflansbageri.se"
+            className="font-headline-lg text-headline-lg text-on-surface-variant hover:text-primary transition-colors duration-300 uppercase leading-none"
           >
-            Press
+            order@wofflansbageri.se
           </a>
           <a
-            href="#"
-            className="font-headline-xl text-headline-xl text-on-surface-variant hover:text-primary transition-colors duration-300 uppercase leading-none"
+            href="https://maps.google.com/?q=Vega+Allé+152,+136+48+Handen"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="font-headline-lg text-headline-lg text-on-surface-variant hover:text-primary transition-colors duration-300 uppercase leading-none flex items-center gap-2"
           >
-            Kontakt
+            Vega Allé 152, Handen
+            <span className="material-symbols-outlined" style={{ fontVariationSettings: "'FILL' 1" }}>location_on</span>
           </a>
         </nav>
         <div className="font-noto-serif text-body-lg text-on-surface max-w-md text-left md:text-right">
