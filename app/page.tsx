@@ -27,7 +27,7 @@ export default function Home() {
         <div className="relative z-10 w-full max-w-container-max mx-auto px-margin pt-16 pb-20 md:pt-24 md:pb-48 flex flex-col md:flex-row items-center justify-center gap-12">
           <div className="flex flex-col items-center gap-8 flex-1">
             <h1 className="font-display-2xl text-headline-xl text-on-surface max-w-[700px] leading-[1] drop-shadow-md">
-              Deg, drama och drömmar.
+              Ditt lokala hantverksbageri i Vega
             </h1>
             <p className="font-body-lg text-body-lg text-on-surface max-w-[600px] p-6 rounded-3xl backdrop-blur-md shadow-sm bg-surface-container-low/60">
               Vi tar vår deg på allvar och våra bakverk ännu allvarligare.
